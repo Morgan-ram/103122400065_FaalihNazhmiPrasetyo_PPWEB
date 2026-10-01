@@ -1,0 +1,304 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Website Responsive</title>
+
+    <style>
+
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+
+
+        header {
+            background-color: #2196f3;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+
+
+        nav {
+            background-color: #333;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li {
+            margin: 0;
+        }
+
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+
+
+        .layout {
+            display: grid;
+
+            grid-template-columns: 220px 1fr;
+
+            gap: 20px;
+
+            padding: 20px;
+
+            min-height: 500px;
+        }
+
+
+
+
+        .sidebar {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .sidebar h3 {
+            margin-top: 0;
+        }
+
+        .sidebar ul {
+            padding-left: 20px;
+        }
+
+        .sidebar li {
+            margin-bottom: 10px;
+        }
+
+
+
+
+        .content {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .content h2 {
+            color: #2196f3;
+        }
+
+
+
+
+        .cards {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 15px;
+
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #eeeeee;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #2196f3;
+        }
+
+
+
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+
+
+
+        @media screen and (max-width: 768px) {
+
+            .layout {
+                grid-template-columns: 160px 1fr;
+            }
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav a {
+                padding: 15px;
+            }
+        }
+
+
+
+
+        @media screen and (max-width: 600px) {
+
+            /* Navbar menjadi vertikal */
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav li {
+                width: 100%;
+                text-align: center;
+            }
+
+
+            /* Sidebar berada di atas konten */
+            .layout {
+                grid-template-columns: 1fr;
+            }
+
+
+            /* Card menjadi satu kolom */
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+
+            header h1 {
+                font-size: 24px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <header>
+        <h1>Website Saya</h1>
+        <p>Contoh Website Responsive</p>
+    </header>
+
+
+    <nav>
+        <ul>
+            <li>
+                <a href="#">Home</a>
+            </li>
+
+            <li>
+                <a href="#">Profil</a>
+            </li>
+
+            <li>
+                <a href="#">Kontak</a>
+            </li>
+
+            <li>
+                <a href="#">Tentang</a>
+            </li>
+        </ul>
+    </nav>
+
+
+
+    <div class="layout">
+
+
+
+
+        <aside class="sidebar">
+
+            <h3>Sidebar</h3>
+
+            <ul>
+                <li>Dashboard</li>
+                <li>Profil</li>
+                <li>Data</li>
+                <li>Pengaturan</li>
+            </ul>
+
+        </aside>
+
+
+
+        <main class="content">
+
+            <h2>Konten Utama</h2>
+
+            <p>
+                Selamat datang di website saya.
+                Website ini dibuat menggunakan HTML dan CSS.
+            </p>
+
+            <p>
+                Layout website menggunakan CSS Grid,
+                sedangkan navbar menggunakan Flexbox.
+            </p>
+
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>HTML</h3>
+                    <p>
+                        Digunakan untuk membuat struktur halaman.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>CSS</h3>
+                    <p>
+                        Digunakan untuk mengatur tampilan website.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Responsive</h3>
+                    <p>
+                        Membuat website dapat menyesuaikan ukuran layar.
+                    </p>
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <footer>
+        <p>&copy; 2026 Website inyong</p>
+    </footer>
+
+</body>
+</html>
