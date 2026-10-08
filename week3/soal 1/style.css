@@ -1,0 +1,60 @@
+/* CSS Selector untuk halaman */
+body {
+    background-color: #f0f4f8;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+/* Bagian profil */
+.profile {
+    width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Judul */
+h1 {
+    color: #2563eb;
+    font-size: 32px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* Deskripsi */
+.description {
+    font-size: 18px;
+    font-weight: normal;
+    font-style: normal;
+    line-height: 1.6;
+}
+
+/* Informasi */
+.info {
+    margin-top: 25px;
+    text-align: left;
+}
+
+.info h2 {
+    color: #2563eb;
+    text-align: center;
+}
+
+/* Styling list */
+ul {
+    background-color: #e8f0fe;
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+
+li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* Warna teks */
+strong {
+    color: #1d4ed8;
+}
