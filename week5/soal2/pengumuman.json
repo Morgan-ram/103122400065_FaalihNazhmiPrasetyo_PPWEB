@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "judul": "Jadwal Perpanjangan Peminjaman Buku",
+        "kategori": "Layanan",
+        "isi": "Mahasiswa dapat melakukan perpanjangan peminjaman buku melalui layanan perpustakaan atau sistem peminjaman online."
+    },
+    {
+        "id": 2,
+        "judul": "Penambahan Koleksi Buku Pemrograman",
+        "kategori": "Koleksi",
+        "isi": "Perpustakaan telah menambahkan koleksi buku terbaru tentang JavaScript, Python, Java, dan pengembangan web."
+    },
+    {
+        "id": 3,
+        "judul": "Jam Operasional Perpustakaan",
+        "kategori": "Informasi",
+        "isi": "Perpustakaan melayani pengunjung pada hari Senin sampai Jumat pukul 08.00 hingga 16.00 WIB."
+    },
+    {
+        "id": 4,
+        "judul": "Seminar Literasi Digital",
+        "kategori": "Kegiatan",
+        "isi": "Perpustakaan mengadakan seminar literasi digital untuk meningkatkan kemampuan mahasiswa dalam mencari informasi."
+    },
+    {
+        "id": 5,
+        "judul": "Pengembalian Buku Tepat Waktu",
+        "kategori": "Layanan",
+        "isi": "Pengunjung diharapkan mengembalikan buku sesuai tanggal yang ditentukan agar tidak dikenakan denda keterlambatan."
+    },
+    {
+        "id": 6,
+        "judul": "Pembaruan Area Baca",
+        "kategori": "Fasilitas",
+        "isi": "Area baca perpustakaan telah diperbarui dengan penambahan meja, kursi, dan fasilitas pendukung belajar."
+    }
+]

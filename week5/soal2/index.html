@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsip Pengumuman Perpustakaan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Arsip Pengumuman Perpustakaan</h1>
+            <p>Informasi dan pengumuman terbaru perpustakaan</p>
+        </header>
+
+        <section class="filter-section">
+            <label for="filterKategori">Filter Kategori:</label>
+
+            <select id="filterKategori">
+                <option value="semua">Semua Kategori</option>
+            </select>
+
+            <p id="jumlahHasil">Jumlah pengumuman: 0</p>
+        </section>
+
+        <div id="statusMemuat" class="status">
+            Memuat pengumuman...
+        </div>
+
+        <div id="pesanError" class="error" hidden>
+            <p>Gagal mengambil data pengumuman.</p>
+            <button id="btnCobaLagi">Coba Lagi</button>
+        </div>
+
+        <div id="pesanKosong" class="empty" hidden>
+            Tidak ada pengumuman pada kategori ini.
+        </div>
+
+        <main id="daftarPengumuman" class="daftar-pengumuman">
+        </main>
+
+    </div>
+
+    <!-- Library jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
