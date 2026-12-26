@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasir Penitipan Helm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Kasir Penitipan Helm</h1>
+        <p class="subtitle">Sistem pengelolaan transaksi penitipan helm</p>
+
+       <form id="formKasir" novalidate>
+            <div class="form-group">
+                <label for="kodeTiket">Kode Tiket</label>
+                <input type="text" id="kodeTiket" placeholder="Masukkan kode tiket">
+            </div>
+
+            <div class="form-group">
+                <label for="durasi">Durasi (Jam)</label>
+                <input type="number" id="durasi" placeholder="1 - 24" min="1" max="24">
+            </div>
+
+            <div class="form-group">
+                <label for="jenisRak">Jenis Rak</label>
+                <select id="jenisRak">
+                    <option value="biasa">Rak Biasa</option>
+                    <option value="besar">Rak Besar (+Rp2.000)</option>
+                </select>
+            </div>
+
+            <button type="submit">Tambah Transaksi</button>
+        </form>
+
+        <p id="pesan"></p>
+
+        <h2>Daftar Transaksi</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Kode Tiket</th>
+                        <th>Durasi</th>
+                        <th>Jenis Rak</th>
+                        <th>Biaya</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="daftarTransaksi"></tbody>
+            </table>
+        </div>
+
+        <div class="total">
+            Total Tagihan: <span id="totalTagihan">Rp0</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
