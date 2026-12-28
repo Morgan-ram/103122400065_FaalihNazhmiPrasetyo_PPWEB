@@ -1,0 +1,33 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Attendance {
+  pending
+  hadir
+  absen
+}
+
+model Workshop {
+  id            String         @id @default(uuid()) @db.Uuid
+  name          String
+  createdAt     DateTime       @default(now())
+  registrations Registration[]
+}
+
+model Registration {
+  id               String     @id @default(uuid()) @db.Uuid
+  workshopId       String     @db.Uuid
+  participantEmail String
+  attendance       Attendance @default(pending)
+  createdAt        DateTime   @default(now())
+  workshop         Workshop   @relation(fields: [workshopId], references: [id], onDelete: Restrict)
+
+  @@unique([workshopId, participantEmail])
+  @@index([workshopId])
+}
