@@ -1,0 +1,96 @@
+{
+  "info": {
+    "name": "Modul 10 - Soal 1 Inventaris",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Tambah audio default stock",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"AUD-001\",\n  \"name\": \"Microphone Condenser\",\n  \"category\": \"audio\"\n}"
+        },
+        "url": "{{baseUrl}}/equipment"
+      }
+    },
+    {
+      "name": "Tambah video",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"VID-001\",\n  \"name\": \"Camera Mirrorless\",\n  \"category\": \"video\",\n  \"stock\": 2\n}"
+        },
+        "url": "{{baseUrl}}/equipment"
+      }
+    },
+    {
+      "name": "Tambah audio kedua",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"AUD-002\",\n  \"name\": \"Audio Mixer\",\n  \"category\": \"audio\",\n  \"stock\": 1\n}"
+        },
+        "url": "{{baseUrl}}/equipment"
+      }
+    },
+    {
+      "name": "Daftar semua",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/equipment"
+      }
+    },
+    {
+      "name": "Filter audio",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/equipment?category=audio"
+      }
+    },
+    {
+      "name": "Uji kode duplikat (jalankan setelah AUD-001 dibuat)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"AUD-001\",\n  \"name\": \"Duplikat\",\n  \"category\": \"audio\"\n}"
+        },
+        "url": "{{baseUrl}}/equipment"
+      }
+    }
+  ]
+}
